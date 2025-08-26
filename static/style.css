@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #1e1e2f;
+    color: #f5f5f5;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.left {
+    flex: 3;
+    padding: 20px;
+}
+
+.right {
+    flex: 1;
+    padding: 20px;
+    background: #2e2e40;
+    border-left: 1px solid #444;
+}
+
+select {
+    margin-bottom: 10px;
+    padding: 5px;
+    font-size: 14px;
+}

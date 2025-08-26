@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Trading Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+    <div class="left">
+        <select id="assetSelect">
+            {% for asset in assets %}
+                <option value="{{ asset }}">{{ asset }}</option>
+            {% endfor %}
+        </select>
+        <canvas id="chart"></canvas>
+    </div>
+    <div class="right">
+        <h2>Current Signal</h2>
+        <p id="currentSignal">NONE</p>
+        <h3>Signal History</h3>
+        <ul id="signalHistory"></ul>
+        <h3>Countdown</h3>
+        <p id="countdown">-</p>
+    </div>
+</div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
